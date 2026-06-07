@@ -1,0 +1,11 @@
+interface:
+  display_name: "Obsidian"
+  short_description: "Use Obsidian as durable context"
+  default_prompt: "Use $obsidian to answer from my Obsidian vault and write back durable findings when appropriate."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "obsidian"
+      description: "Obsidian or vault MCP server for reading, writing, searching, and verifying vault notes."
+policy:
+  allow_implicit_invocation: true
